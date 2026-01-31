@@ -46,39 +46,4 @@ pip install arxiv requests beautifulsoup4 aiohttp redis sqlalchemy
 # Development
 pip install pytest black isort mypy jupyter
 ```
-
-research_agent/
-├── app/
-│   ├── __init__.py
-│   ├── main.py              # FastAPI entry point
-│   ├── config.py            # Environment variables
-│   ├── models.py            # Pydantic schemas
-│   ├── agent/
-│   │   ├── __init__.py
-│   │   ├── graph.py         # LangGraph workflow definition
-│   │   ├── nodes.py         # Agent node functions
-│   │   ├── state.py         # State management
-│   │   └── prompts.py       # Prompt templates
-│   ├── services/
-│   │   ├── __init__.py
-│   │   ├── pdf_processor.py # PDF extraction & chunking
-│   │   ├── vector_store.py  # Chroma/Pinecone operations
-│   │   ├── llm_service.py   # LLM initialization
-│   │   └── arxiv_client.py  # ArXiv search
-│   └── api/
-│       ├── __init__.py
-│       ├── routes.py        # HTTP endpoints
-│       └── dependencies.py  # FastAPI dependencies
-├── tests/
-│   └── test_agent.py
-├── notebooks/               # For experimentation
-│   └── prototyping.ipynb
-├── data/                    # Local storage
-│   ├── uploads/            # Uploaded PDFs
-│   └── chroma_db/          # Vector DB persistence
-├── docker/
-│   ├── Dockerfile
-│   └── docker-compose.yml
-├── requirements.txt
-├── .env.example
-└── README.md
+![img.png](img.png)
