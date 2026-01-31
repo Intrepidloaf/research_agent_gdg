@@ -5,16 +5,11 @@ Processes: Extracts text, chunks it, stores in vector DB
 Analyzes: Uses RAG to answer questions across papers
 Integrates: Communicates with the supervisor (LangGraph) via API
 Copy
-┌─────────────────┐     ┌──────────────────┐     ┌─────────────────┐
-│   Supervisor    │────▶│  Research Agent  │────▶│   Vector DB     │
-│  (LangGraph)    │     │  (Your Service)  │     │  (Chroma/Pine)  │
-└─────────────────┘     └──────────────────┘     └─────────────────┘
-                                │
-                                ▼
-                        ┌──────────────────┐
-                        │   ArXiv API      │
-                        │   Gemini/Claude  │
-                        └──────────────────┘
+
+   Supervisor(LangGraph) ---> Research Agent(Your Service) ---> Vector DB(Chroma/Pine) ---> ArXiv API Gemini/Claude     
+       
+
+
 2. Complete Tech Stack
 Core Stack (Required)
 Framework: FastAPI (API layer) + LangChain (LLM framework) + LangGraph (agent workflows)
